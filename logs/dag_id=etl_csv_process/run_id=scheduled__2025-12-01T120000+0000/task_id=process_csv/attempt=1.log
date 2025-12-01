@@ -1,0 +1,18 @@
+{"timestamp":"2025-12-01T12:00:13.133650Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-12-01T12:00:13.160387Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/etl_dag.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-12-01T12:00:13.323133Z","level":"warning","event":"The `airflow.operators.bash.BashOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.bash.BashOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/etl_dag.py","lineno":3,"logger":"py.warnings"}
+{"timestamp":"2025-12-01T12:00:13.323452Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/etl_dag.py","lineno":4,"logger":"py.warnings"}
+{"timestamp":"2025-12-01T12:00:13.408053Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-12-01T12:00:13.412288Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-12-01T12:00:13.414129Z","level":"info","event":"Current task name:process_csv","logger":"task.stdout"}
+{"timestamp":"2025-12-01T12:00:13.417465Z","level":"info","event":"Dag name:etl_csv_process","logger":"task.stdout"}
+{"timestamp":"2025-12-01T12:00:13.698963Z","level":"info","event":"   Order_id  customer_id   Product  Quantity  Price  Order_date","logger":"task.stdout"}
+{"timestamp":"2025-12-01T12:00:13.699504Z","level":"info","event":"0      1001            1  Widget A         2  19.99  15-01-2024","logger":"task.stdout"}
+{"timestamp":"2025-12-01T12:00:13.699877Z","level":"info","event":"1      1002            2  Widget B         1  29.99  16-01-2024","logger":"task.stdout"}
+{"timestamp":"2025-12-01T12:00:13.700135Z","level":"info","event":"2      1003            1  Widget C         5   9.99  17-01-2024","logger":"task.stdout"}
+{"timestamp":"2025-12-01T12:00:13.700347Z","level":"info","event":"3      1004            3  Widget A         3  19.99  18-01-2024","logger":"task.stdout"}
+{"timestamp":"2025-12-01T12:00:13.700652Z","level":"info","event":"4      1005            4  Widget D         4  14.99  19-01-2024","logger":"task.stdout"}
+{"timestamp":"2025-12-01T12:00:13.721531Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":215}
+{"timestamp":"2025-12-01T12:00:13.791978Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-12-01T12:00:13.792471Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-12-01T12:00:13.792715Z","level":"info","event":"Task operator:<Task(PythonOperator): process_csv>","logger":"task.stdout"}
